@@ -1,5 +1,7 @@
 # Harbor — 日本家宽出口服务（自维护）
 
+状态：2026-12-20 实测延时 900 多毫秒，用户决定暂停，实例已删除省额度；代码保留，按本文可重建。
+
 部署于 Unikraft Cloud 新加坡区（sin），512MiB 常驻实例，镜像 `alan/harbor:latest`。
 架构：Caddy（edge，:8080，平台 TLS 443 转发）+ Mihomo（core，用户态 OpenVPN 出口）+ refresh（每 45 分钟拉 VPN Gate 公开列表、热重载换血）。
 
